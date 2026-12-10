@@ -637,8 +637,8 @@ BoxCollider2D:
   m_Offset: {x: 0.04883051, y: 0.010248184}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.61235934}
-    oldSize: {x: 6, y: 6}
+    pivot: {x: 0.5208073, y: 0.5208073}
+    oldSize: {x: 1.25, y: 2.125}
     newSize: {x: 0.22, y: 0.36}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
