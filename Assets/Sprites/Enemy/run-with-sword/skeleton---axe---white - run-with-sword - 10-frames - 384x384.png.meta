@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: 26520661be2ba4be79ac449dc43974a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1018201780510187713
+    second: skeleton---axe---white - run-with-sword - 10-frames - 384x384_0
+  - first:
+      213: -4804447235479231230
+    second: skeleton---axe---white - run-with-sword - 10-frames - 384x384_1
+  - first:
+      213: 8179245535911763894
+    second: skeleton---axe---white - run-with-sword - 10-frames - 384x384_2
+  - first:
+      213: -5369075765959208523
+    second: skeleton---axe---white - run-with-sword - 10-frames - 384x384_3
+  - first:
+      213: -6375726989419986947
+    second: skeleton---axe---white - run-with-sword - 10-frames - 384x384_4
+  - first:
+      213: -2678977941067061305
+    second: skeleton---axe---white - run-with-sword - 10-frames - 384x384_5
+  - first:
+      213: 9147345247482604344
+    second: skeleton---axe---white - run-with-sword - 10-frames - 384x384_6
+  - first:
+      213: 3157785009074015097
+    second: skeleton---axe---white - run-with-sword - 10-frames - 384x384_7
+  - first:
+      213: -5205355168590042143
+    second: skeleton---axe---white - run-with-sword - 10-frames - 384x384_8
+  - first:
+      213: 859918396100446108
+    second: skeleton---axe---white - run-with-sword - 10-frames - 384x384_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: skeleton---axe---white - run-with-sword - 10-frames - 384x384_0
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 24
+        width: 188
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f150310ee9ed1f0800000000000000
+      internalID: -1018201780510187713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton---axe---white - run-with-sword - 10-frames - 384x384_1
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 23
+        width: 218
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2052723c1bc235db0800000000000000
+      internalID: -4804447235479231230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton---axe---white - run-with-sword - 10-frames - 384x384_2
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 30
+        width: 240
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf58baba74828170800000000000000
+      internalID: 8179245535911763894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton---axe---white - run-with-sword - 10-frames - 384x384_3
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 24
+        width: 239
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1d7d599063d75b0800000000000000
+      internalID: -5369075765959208523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton---axe---white - run-with-sword - 10-frames - 384x384_4
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 22
+        width: 214
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff30ca451ed487a0800000000000000
+      internalID: -6375726989419986947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton---axe---white - run-with-sword - 10-frames - 384x384_5
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 21
+        width: 186
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c72795a1cb52dad0800000000000000
+      internalID: -2678977941067061305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton---axe---white - run-with-sword - 10-frames - 384x384_6
+      rect:
+        serializedVersion: 2
+        x: 2379
+        y: 25
+        width: 216
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bee02b906e1fe70800000000000000
+      internalID: 9147345247482604344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton---axe---white - run-with-sword - 10-frames - 384x384_7
+      rect:
+        serializedVersion: 2
+        x: 2748
+        y: 32
+        width: 232
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b09ee2cb4b2db20800000000000000
+      internalID: 3157785009074015097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton---axe---white - run-with-sword - 10-frames - 384x384_8
+      rect:
+        serializedVersion: 2
+        x: 3122
+        y: 26
+        width: 243
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb6276ad0dd2c7b0800000000000000
+      internalID: -5205355168590042143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeleton---axe---white - run-with-sword - 10-frames - 384x384_9
+      rect:
+        serializedVersion: 2
+        x: 3516
+        y: 21
+        width: 232
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c970467a93b0feb00800000000000000
+      internalID: 859918396100446108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      skeleton---axe---white - run-with-sword - 10-frames - 384x384_0: -1018201780510187713
+      skeleton---axe---white - run-with-sword - 10-frames - 384x384_1: -4804447235479231230
+      skeleton---axe---white - run-with-sword - 10-frames - 384x384_2: 8179245535911763894
+      skeleton---axe---white - run-with-sword - 10-frames - 384x384_3: -5369075765959208523
+      skeleton---axe---white - run-with-sword - 10-frames - 384x384_4: -6375726989419986947
+      skeleton---axe---white - run-with-sword - 10-frames - 384x384_5: -2678977941067061305
+      skeleton---axe---white - run-with-sword - 10-frames - 384x384_6: 9147345247482604344
+      skeleton---axe---white - run-with-sword - 10-frames - 384x384_7: 3157785009074015097
+      skeleton---axe---white - run-with-sword - 10-frames - 384x384_8: -5205355168590042143
+      skeleton---axe---white - run-with-sword - 10-frames - 384x384_9: 859918396100446108
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
